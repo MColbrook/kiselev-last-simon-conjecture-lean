@@ -71,7 +71,7 @@ Python validator versions are recorded in the metadata output.
 ## Provenance and review
 
 Matthew J. Colbrook is the sole project author and responsible maintainer.
-He checked the translation from the manuscript to the Lean statements.
+He checked the original translation from the manuscript to the Lean statements.
 AI-assisted proof development and independent AI reviews are disclosed in
 [formalization.yaml](formalization.yaml) and [reviews/](reviews/). These
 reviews are explicitly AI reviews. Kernel checking and independent proof

@@ -1,7 +1,7 @@
 {
   "scope": "All52 declarations listed in comparator.json: full counterexample/refinement, essential spectra and isolated eigenvalues, general spectral criteria, actual whole-line Floquet, full gap geometry, literal formulas and supporting results; see RESULTS.md for exact domains and historical exclusions",
-  "cwd": "/home/mjc249/ac_instability_palomar_20261209_01a25add/.tmp/kiselev-last-simon-conjecture-lean",
-  "started_utc": "2026-12-10T10:18:12.861331+00:00",
+  "cwd": "/dev/shm/kls_replay_20261210.YYTMbTNz",
+  "started_utc": "2026-12-10T21:42:35.375277+00:00",
   "input_hashes": {
     ".gitignore": "4354a2ddbf7af16f7b5b542be414c75440dfa440218ad4f072a499a982d41c84",
     "ACInstability/Background/BorelCantelli.lean": "ee3d97a6ff9a5547edf9aac967211c9306b9dfa575c88f5142774e6c75769d3e",
@@ -18,7 +18,7 @@
     "ACInstability/Background/SineBadSets.lean": "4597a31a4f302d8e46b088c090abf38b128f573877fe5464b545846ae4070c5c",
     "ACInstability/Background.lean": "8701434b67ff2d9c1b53ee4486ffb4555296893af647e5d96def2b7bc90fff24",
     "ACInstability/Bounds.lean": "7fb6927a9254f8706a833324341b2cf4615bb9db7808466dacf3e494a4d29d9e",
-    "ACInstability/CellAlgebra.lean": "fc89e1a73ca96737fba907b47c19f671fc7a1ed17e51422a1b488505b1952062",
+    "ACInstability/CellAlgebra.lean": "d729dbbd73ad1d17ec0abcc16ed6a23504082662e2440b396f3dfbbe264f34cf",
     "ACInstability/Construction.lean": "13b59924d6e3ec431a7df8e27e403dc3be7d80ea7f7062453913f31b3696bcf5",
     "ACInstability/Continuum/ACFTC.lean": "441156e27c73bb3af62fe5806d96e88017dfe326ba8b8a8b9424934a409f996f",
     "ACInstability/Continuum/BandEvaluation.lean": "c85259ee675a1710b9069972c6bf6df860cf35853117d2d96e731e878b8b7fe6",
@@ -297,19 +297,19 @@
     "ACInstability.lean": "80b8c9c254e2b68355fd595a92526db19454da34f1ef4cb21159ec09d87eaffc",
     "ATTRIBUTION.md": "561e6a145178a49608498120a69ecc03cf5ef72b033a2997e3c906a772706d63",
     "AxiomReport.lean": "5aa57dc024efedbea4c8628e9e143b20dd50f10e3b691aa40afb696bd0b31169",
-    "CLAIMS.md": "a50991b3a37b12f563914c19b0c4f6a844f76805f019e1a3af9107380c81be77",
-    "Challenge.lean": "a2e13fe44aaef75d46a6ff64d2a747423c2d80cb8262a91f9134bc6d0becfa68",
+    "CLAIMS.md": "18bc49d2daf159b491549bdad0f18d854513f40cd75caf6022d5ea40f6d4f3cd",
+    "Challenge.lean": "bd95b268f1dc30586277bd7c623427ede0e5453502bf930a5652c0c853ef33f8",
     "LICENSE": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363",
     "PaperClaims.lean": "63b5af755a4e75ef3779af6a4baa66b8e9ba2c9c01acb17eca6fa8fdcb30f6be",
-    "README.md": "d7a3fc9ca080ca28b33200f019f1581eff12c82acd177080ba4913821d243913",
-    "RESULTS.md": "d0a306fc20d95e4ffcaf7042acda7f7722db3bbc5461ada2482720f821d50749",
-    "Solution.lean": "2313c0718ad05bcd9def617ca5e6408fcb8c59f4359e30a32fb935efadb31228",
+    "README.md": "781ff9bea96fa45364d98d83a17246bce463ab4789a665a73424514153bd443b",
+    "RESULTS.md": "967cff5570a894bca6a827470e4f0a195ddfb18c231f6e77025d315088cef69e",
+    "Solution.lean": "68244641d1b5d5aeb226a131cc95cd3b04d1c27469de8d04392276bac973338b",
     "comparator.json": "6cebb0fe429d0a91cc7df44d1634bcc8994a6d91dcb7e6e9e3f53030fd34f50c",
-    "formalization.yaml": "03d7660d46fa38f3eb216cb1676f42265fb5ffbb06597b2c4db9de7a0a651e7e",
+    "formalization.yaml": "55654953f3190cee0cb730d69ec2424a22b892ea55b264e20c1823f22675a03d",
     "lake-manifest.json": "cc1248aeb01604e67c43d5747b979ee831c382d0593b34ee835bf22aebaf3f56",
     "lakefile.toml": "7d53ac78042172add139b68fc1c7c133117d54f78880300ee87e449bae779072",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "reviews/README.md": "96771e5f597b0088e6d0d0143a0cc2d0910ccd43802924b1b7fd93f45d18c46d",
+    "reviews/README.md": "efc0976afc561bee09954d158af2a500f26b5697a7494e18cbf8cfb9d084a4db",
     "reviews/proof_review.md": "9a89cf6a9f25ff79fec0198f97bd4617e0730df72869ec8d64b1e78b5bacc84e",
     "reviews/repository_review.md": "9e86135a34d982eaf0665280da94c735d435f0f6b60f1e365da5ab21b7385f01",
     "schema/PROVENANCE.md": "67b8e2f80f207e4f9c67a55fa2f270114dd652d83e8889b581a19cfca574850c",
@@ -317,7 +317,7 @@
     "scripts/audit_sources.py": "4639bf65968b9ac65cb9c2c0f920c1006c66935d15014db8259a108b65031423",
     "scripts/check_inputs.py": "d1613ce9564fce51c4fd4a8217628610526dc3bd6ee40580531450ebf2e9eb16",
     "scripts/direct-lean-env.sh": "8bd49c81e0335235dc7cc03e7afcd9741dfb2830aa34771e059aa87a0f5e9645",
-    "scripts/generate_final_status.py": "2565e1bcb416728c496841cdb882ec28283a419744a918218663d68aa1c88ff9",
+    "scripts/generate_final_status.py": "e5f9c5f854c302601f36a77f7ce360cbed442da97b3bdaa2e06fce10f91f99ee",
     "scripts/record_environment.py": "8b9a6217b3f0c80ad232112007fe5486cd9fe0b8f3d160b3f801b2b8f4919312",
     "scripts/validate_metadata.py": "e4b5662ea2512420a9633fc6c0e94ef7b59e0f674ca87e8ffc3724761ad43baa",
     "scripts/verify-comparator.sh": "cf287456f8b17ed02d7dee5eb32912b54e355f209d18fc4abf951465a01f6228",
@@ -337,9 +337,9 @@
         "scripts/record_environment.py"
       ],
       "exit_code": 0,
-      "elapsed_seconds": 3.969,
+      "elapsed_seconds": 0.446,
       "output": "verification/environment.log",
-      "output_sha256": "ab27b16bc89243d675422515f3dd71127b7b7f549dab69b5f1a0a2a7b8d47a94"
+      "output_sha256": "d58751549af147de5a9f487dcae42e37b285b89c31370e32a3b21651c68b8456"
     },
     {
       "name": "lake-build",
@@ -348,9 +348,9 @@
         "build"
       ],
       "exit_code": 0,
-      "elapsed_seconds": 11.756,
+      "elapsed_seconds": 7.781,
       "output": "verification/lake-build.log",
-      "output_sha256": "e33f57f1a89de4a7e8974ed2d06f8ca1cc7118501638af94cc8863cd73c76070"
+      "output_sha256": "211424d02cdd7267d5187d7a90fa1d3343586d76ed4f40cc21c5a1e4b3dd48e6"
     },
     {
       "name": "axioms",
@@ -361,7 +361,7 @@
         "AxiomReport.lean"
       ],
       "exit_code": 0,
-      "elapsed_seconds": 14.749,
+      "elapsed_seconds": 5.116,
       "output": "verification/axioms.log",
       "output_sha256": "865604cf7e485f239a243e0a49bf5374af0cebbfcb6b3c1868378ae02023b871"
     },
@@ -372,9 +372,9 @@
         "scripts/verify-comparator.sh"
       ],
       "exit_code": 0,
-      "elapsed_seconds": 701.927,
+      "elapsed_seconds": 359.84,
       "output": "verification/comparator.log",
-      "output_sha256": "4fa5b0a014a9470d651b33d3a8b5c2ae4d269c7c186b4298b2cc55798bdf5b50"
+      "output_sha256": "015f2956837724b11f7684088abf566c5ff709f99b629c6d10e87f9b2285b9d0"
     },
     {
       "name": "source-audit",
@@ -383,9 +383,9 @@
         "scripts/audit_sources.py"
       ],
       "exit_code": 0,
-      "elapsed_seconds": 3.593,
+      "elapsed_seconds": 1.345,
       "output": "verification/source-audit.json",
-      "output_sha256": "221f3e4c0d24176fdedec4f487d4d6c38a82938e9164c8a0112be679fb8ff7e4"
+      "output_sha256": "d2ff887d8bf8cb089311d4f91c352d5af321534802911ef37c306e2f6b076aab"
     },
     {
       "name": "metadata",
@@ -394,12 +394,12 @@
         "scripts/validate_metadata.py"
       ],
       "exit_code": 0,
-      "elapsed_seconds": 0.303,
+      "elapsed_seconds": 0.163,
       "output": "verification/metadata.log",
       "output_sha256": "3ee4b715b2098a7f0474187e368cdf17f058b91eb7b94a85aa724e91ebadfaf5"
     }
   ],
-  "finished_utc": "2026-12-10T10:30:29.368962+00:00",
+  "finished_utc": "2026-12-10T21:48:50.108121+00:00",
   "inputs_unchanged": true,
   "passed": true
 }

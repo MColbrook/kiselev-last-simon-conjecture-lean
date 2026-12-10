@@ -20,16 +20,16 @@
     "Quot.sound"
   ],
   "input_hashes": {
-    "Challenge.lean": "a2e13fe44aaef75d46a6ff64d2a747423c2d80cb8262a91f9134bc6d0becfa68",
-    "Solution.lean": "2313c0718ad05bcd9def617ca5e6408fcb8c59f4359e30a32fb935efadb31228",
+    "Challenge.lean": "bd95b268f1dc30586277bd7c623427ede0e5453502bf930a5652c0c853ef33f8",
+    "Solution.lean": "68244641d1b5d5aeb226a131cc95cd3b04d1c27469de8d04392276bac973338b",
     "ACInstability/SubmissionDefinitions.lean": "39b739a4703dfd19b99b801ba0da24635a2daa6f4fb328affaf147d039884ba9"
   },
-  "run_receipt_sha256": "58584f5a1c2cac96015dbb4952d883cfd8b87383e7d300e76e17790cd0f9788d",
-  "finished_utc": "2026-12-10T10:30:29.368962+00:00",
+  "run_receipt_sha256": "c905a6f5faa2aec0f55659a554918a423278bb75a14cfeea3a711a830683a739",
+  "finished_utc": "2026-12-10T21:48:50.108121+00:00",
   "exclusions": [
     "Complete cited historical results C01-C07, including the external L1 stability theorem used in the sharpness interpretation.",
     "The complete external Last-Simon liminf characterization and original averaged-measure construction C08/C09; independent checked arguments prove the full paper-specific Lemmas2.1/2.2 and Proposition2.3.",
     "Nonmathematical declarations of the externally cited manuscript.",
-    "Human peer review of the Lean proof implementations, public publication, Palomar registration and Palomar acceptance."
+    "Human peer review of the Lean proof implementations, Palomar registration and Palomar acceptance."
   ]
 }

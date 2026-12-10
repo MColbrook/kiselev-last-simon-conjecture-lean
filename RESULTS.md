@@ -85,6 +85,13 @@ not be contained in K itself; K' supplies the endpoint margins.
 
 ## Literal formulas
 
+The continuum period half-trace formula in Section 3.2 assumes both
+wavenumbers are nonzero. On the oscillatory domain of the paper these are
+`k = sqrt(E)` and `h = sqrt(E - lambda)`, with `E > 0` and `E > lambda`.
+At zero wavenumber the free equation is `u'' = 0` and its transfer over
+length `t` is the shear with rows `(1, t)` and `(0, 1)`. The all-energy
+Floquet statement uses the ODE transfer, including at these thresholds.
+
 The bracketed normalized continuum factor, discrete phase correction and
 complex amplitude have full joint C-infinity regularity on their natural
 domains (E>0,lambda<E for the continuum; -2<E<2 for the discrete correction).
@@ -126,6 +133,6 @@ The manuscript is cited by DOI and is not distributed here. Independent
 statement, proof and clarity reviews are labelled AI reviews. Actual
 mechanical acceptance for the repository contents is recorded in
 `verification/run-receipt.json` and `verification/FINAL_STATUS.md`.
-Matthew J. Colbrook checked the translation from the manuscript to the Lean
-statements. No human peer review of the Lean proof implementations, public
-registration or Palomar acceptance is claimed.
+Matthew J. Colbrook checked the original manuscript-to-Lean translation.
+The [review index](reviews/README.md) records the subsequent AI review of
+the half-trace correction.

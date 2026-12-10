@@ -38,7 +38,7 @@ namespace ACInstability
 @[expose] def shear (a : ℝ) : Matrix (Fin 2) (Fin 2) ℝ := !![1, 0; a, 1]
 
 /-- The free continuum transfer over distance `t` with nonzero wavenumber `k`.
-The determinant assertion below explicitly requires `k ≠ 0`. -/
+At `k = 0` the physical transfer has upper-right entry `t`. -/
 @[expose] def continuumFree (k t : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
   !![Real.cos (k*t), Real.sin (k*t)/k; -k*Real.sin (k*t), Real.cos (k*t)]
 
@@ -101,12 +101,13 @@ theorem continuum_free_conjugacy (k t : ℝ) (hk : k ≠ 0) :
     simp [continuumFree, continuumBasis, rotation]
   all_goals field_simp
 
-/-- Explicit multiplication gives the continuum half-trace in Section 3.2. -/
-theorem continuum_period_half_trace (k h t : ℝ) :
+/-- Half-trace in Section 3.2 for nonzero free and barrier wavenumbers. -/
+theorem continuum_period_half_trace (k h t : ℝ) (hk : k ≠ 0) (hh : h ≠ 0) :
     Matrix.trace (continuumFree h 1 * continuumFree k t) / 2 =
       Real.cos (k*t) * Real.cos h -
         ((k/h + h/k)/2) * Real.sin (k*t) * Real.sin h := by
   simp [continuumFree, Matrix.trace_fin_two]
+  field_simp [hk, hh]
   ring
 
 /-- Algebraic covariance of the invariant quadratic form for any real 2×2 matrix. -/

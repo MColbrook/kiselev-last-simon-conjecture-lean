@@ -165,12 +165,12 @@ theorem continuum_free_conjugacy (k t : ℝ) (hk : k ≠ 0) :
     continuumFree k t * continuumBasis k = continuumBasis k * rotation (k*t) := by
   exact ACInstability.continuum_free_conjugacy k t hk
 
-/-- Explicit multiplication gives the continuum half-trace in Section 3.2. -/
-theorem continuum_period_half_trace (k h t : ℝ) :
+/-- Half-trace in Section 3.2 for nonzero free and barrier wavenumbers. -/
+theorem continuum_period_half_trace (k h t : ℝ) (hk : k ≠ 0) (hh : h ≠ 0) :
     Matrix.trace (continuumFree h 1 * continuumFree k t) / 2 =
       Real.cos (k*t) * Real.cos h -
         ((k/h + h/k)/2) * Real.sin (k*t) * Real.sin h := by
-  exact ACInstability.continuum_period_half_trace k h t
+  exact ACInstability.continuum_period_half_trace k h t hk hh
 
 /-- Algebraic covariance of the invariant quadratic form for any real 2×2 matrix. -/
 theorem invariantForm_covariant (a b c d : ℝ) :

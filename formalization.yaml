@@ -114,22 +114,24 @@ fidelity:
     stated explicitly. AC supports are compared modulo null sets using
     RN-positive sets. Whole-line periodic operators are genuinely bilateral.
     The increasing discrete phase reverses the integer center labels.
+    The continuum period half-trace formula assumes nonzero wavenumbers k and h.
+    In the paper these are sqrt(E) and sqrt(E - lambda) on the oscillatory domain.
     The continuum atan phase agrees with principal arg in a uniform
     small-height neighborhood. Gap constants precede height, period and
     energy; an enlarged regular interval supplies endpoint margins.
     Alternative checked operator and spectral arguments establish the
     paper's stated consequences without assuming cited historical results.
 review:
-  status: "Matthew J. Colbrook checked the manuscript-to-Lean statement translation; separate AI proof, fidelity and clarity reviews; no Palomar acceptance claimed"
+  status: "Matthew J. Colbrook checked the original manuscript-to-Lean statement translation; separate AI proof, fidelity and clarity reviews; no Palomar acceptance claimed"
   reviewers:
-    - "Matthew J. Colbrook: checked the translation from the manuscript to the Lean statements"
+    - "Matthew J. Colbrook: checked the original translation from the manuscript to the Lean statements"
     - "Codex spectral_proofs AI: independent statement-interface, proof-preservation and repository review; authored mathematical foundations excluded as specified in the report"
     - "Codex construction_proofs AI: independent statement, proof-cleanup and submission review; authored mathematical foundations excluded as specified in the report"
   notes: >-
-    Matthew J. Colbrook checked the translation from the manuscript to the
-    Lean statements. This records a human check of statement fidelity,
-    without asserting human peer review of the Lean proof implementations.
-    Current reports and frozen source hashes are in reviews/ and verification/.
+    Matthew J. Colbrook checked the original translation from the manuscript
+    to the Lean statements. The review index in reviews/README.md identifies
+    the revisions covered by the original reports and the separate AI review
+    of the corrected half-trace statement.
     AI reviews are distinct from Lean kernel checking and independent
     exported-proof checking. Upstream authors remain credited for reused
     source; Matthew J. Colbrook is the sole author of this project.

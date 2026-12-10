@@ -43,7 +43,7 @@ excluded = [
     'Complete cited historical results C01-C07, including the external L1 stability theorem used in the sharpness interpretation.',
     'The complete external Last-Simon liminf characterization and original averaged-measure construction C08/C09; independent checked arguments prove the full paper-specific Lemmas2.1/2.2 and Proposition2.3.',
     'Nonmathematical declarations of the externally cited manuscript.',
-    'Human peer review of the Lean proof implementations, public publication, Palomar registration and Palomar acceptance.'
+    'Human peer review of the Lean proof implementations, Palomar registration and Palomar acceptance.'
 ]
 scope = (
     'Theorem1.1 and Remark4.1 with the same actual potentials, all fixed boundaries and caps; '
@@ -96,7 +96,7 @@ lines += ['', f'Strict Comparator accepted all {n} statements. con-ron accepted 
     '[run-receipt.json](run-receipt.json). [COMMANDS.md](COMMANDS.md) records the environment. '
     f"The receipt finished at `{receipt['finished_utc']}`. "
     '[final-receipt-check.log](final-receipt-check.log) retains the separate receipt-check output.', '',
-    'Matthew J. Colbrook checked the translation from the manuscript to the Lean statements. '
+    'Matthew J. Colbrook checked the original translation from the manuscript to the Lean statements. '
     'Separate statement, proof and clarity reviews are **AI reviews**, with authorship '
     'exclusions and frozen hashes in [reviews/README.md](../reviews/README.md). Kernel checking '
     'and exported-proof replay are separate mechanical evidence.', '',
