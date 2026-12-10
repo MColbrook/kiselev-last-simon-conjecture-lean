@@ -1,0 +1,1485 @@
+Resolving dependencies
+Building Challenge
+⚠ [3054/3055] Replayed Challenge
+warning: Challenge.lean:113:8: declaration uses `sorry`
+warning: Challenge.lean:117:8: declaration uses `sorry`
+warning: Challenge.lean:122:8: declaration uses `sorry`
+warning: Challenge.lean:127:8: declaration uses `sorry`
+warning: Challenge.lean:133:8: declaration uses `sorry`
+warning: Challenge.lean:139:8: declaration uses `sorry`
+warning: Challenge.lean:144:8: declaration uses `sorry`
+warning: Challenge.lean:150:8: declaration uses `sorry`
+warning: Challenge.lean:157:8: declaration uses `sorry`
+warning: Challenge.lean:164:8: declaration uses `sorry`
+warning: Challenge.lean:168:8: declaration uses `sorry`
+warning: Challenge.lean:173:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:189:8: declaration uses `sorry`
+warning: Challenge.lean:194:8: declaration uses `sorry`
+warning: Challenge.lean:201:8: declaration uses `sorry`
+warning: Challenge.lean:206:8: declaration uses `sorry`
+warning: Challenge.lean:212:8: declaration uses `sorry`
+warning: Challenge.lean:218:8: declaration uses `sorry`
+warning: Challenge.lean:222:8: declaration uses `sorry`
+warning: Challenge.lean:226:8: declaration uses `sorry`
+warning: Challenge.lean:230:8: declaration uses `sorry`
+warning: Challenge.lean:236:8: declaration uses `sorry`
+warning: Challenge.lean:242:8: declaration uses `sorry`
+warning: Challenge.lean:248:8: declaration uses `sorry`
+warning: Challenge.lean:252:8: declaration uses `sorry`
+warning: Challenge.lean:257:8: declaration uses `sorry`
+warning: Challenge.lean:264:8: declaration uses `sorry`
+warning: Challenge.lean:271:8: declaration uses `sorry`
+warning: Challenge.lean:277:8: declaration uses `sorry`
+warning: Challenge.lean:284:8: declaration uses `sorry`
+warning: Challenge.lean:291:8: declaration uses `sorry`
+warning: Challenge.lean:299:8: declaration uses `sorry`
+warning: Challenge.lean:305:8: declaration uses `sorry`
+warning: Challenge.lean:310:8: declaration uses `sorry`
+warning: Challenge.lean:315:8: declaration uses `sorry`
+warning: Challenge.lean:322:8: declaration uses `sorry`
+warning: Challenge.lean:329:8: declaration uses `sorry`
+warning: Challenge.lean:337:8: declaration uses `sorry`
+warning: Challenge.lean:346:8: declaration uses `sorry`
+warning: Challenge.lean:359:8: declaration uses `sorry`
+warning: Challenge.lean:803:8: declaration uses `sorry`
+warning: Challenge.lean:819:8: declaration uses `sorry`
+warning: Challenge.lean:834:8: declaration uses `sorry`
+warning: Challenge.lean:843:8: declaration uses `sorry`
+warning: Challenge.lean:939:8: declaration uses `sorry`
+warning: Challenge.lean:942:8: declaration uses `sorry`
+warning: Challenge.lean:946:8: declaration uses `sorry`
+warning: Challenge.lean:947:8: declaration uses `sorry`
+warning: Challenge.lean:948:8: declaration uses `sorry`
+warning: Challenge.lean:949:8: declaration uses `sorry`
+warning: Challenge.lean:984:8: declaration uses `sorry`
+Build completed successfully (3055 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ACInstability.Verified.period_succ, ACInstability.Verified.stepCount_mul_stepDrop, ACInstability.Verified.stepDrop_eq_next_period, ACInstability.Verified.next_height_le_stepDrop, ACInstability.Verified.step_value_bounds, ACInstability.Verified.stepLength_mul_stepDrop, ACInstability.Verified.stepCount_mul_barrierHeight, ACInstability.Verified.background_squared_block_cost, ACInstability.Verified.perturbation_block_mass, ACInstability.Verified.height_three, ACInstability.Verified.lpCost_nonneg, ACInstability.Verified.blockBudget_eq_lpCost, ACInstability.Verified.finite_step_cost_le_budget, ACInstability.Verified.lpCost_summable, ACInstability.Verified.finite_step_cost_summable, ACInstability.Verified.barrierHeight_tendsto_zero, ACInstability.Verified.height_tendsto_zero, ACInstability.Verified.phase_step_relative_tendsto_zero, ACInstability.Verified.rotation_det, ACInstability.Verified.discreteFree_det, ACInstability.Verified.discreteBasis_det, ACInstability.Verified.discrete_free_conjugacy, ACInstability.Verified.discrete_barrier_conjugacy, ACInstability.Verified.shear_rotation_half_trace, ACInstability.Verified.continuumFree_det, ACInstability.Verified.continuum_free_conjugacy, ACInstability.Verified.continuum_period_half_trace, ACInstability.Verified.invariantForm_covariant, ACInstability.Verified.invariantForm_preserved, ACInstability.Verified.invariantForm_rotation, ACInstability.Verified.continuum_amplitude_identity, ACInstability.Verified.discrete_free_power_conjugacy, ACInstability.Verified.discrete_period_conjugacy, ACInstability.Verified.discrete_period_det, ACInstability.Verified.cos_sq_lower, ACInstability.Verified.gap_margin, ACInstability.Verified.sqrt_metric_ratio_bound, ACInstability.Verified.endpoint_sum_bound, ACInstability.Verified.integrated_endpoint_bound, ACInstability.Verified.zero_of_endpoint_estimates, ACInstability.Verified.measure_zero_of_endpoint_growth, ACInstability.Verified.paper_main_and_small_norm_refinement, ACInstability.Verified.paper_main_refinement_and_essential_spectra, ACInstability.Verified.general_continuum_spectral_criteria, ACInstability.Verified.general_discrete_spectral_criteria, ACInstability.Verified.periodic_discrete_floquet, ACInstability.Verified.periodic_continuum_floquet, ACInstability.Verified.periodic_cell_complex_phase_regularities, ACInstability.Verified.arcsine_full_period_and_counting, ACInstability.Verified.sl2_hyperbolic_spectral_formula, ACInstability.Verified.source_product_and_spatial_means, ACInstability.Verified.uniform_periodic_gap_geometry, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [3189/3272] Replayed ACInstability.Operators.Discrete
+warning: ACInstability/Operators/Discrete.lean:48:27: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Operators/Discrete.lean:118:31: This simp argument is unused:
+  potentialOperator_coordinate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lp.inner_eq_tsum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Operators/Discrete.lean:121:28: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [RCLike.inner_apply, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Operators/Discrete.lean:150:54: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [leftShift_coordinate, delta, lp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Operators/Discrete.lean:162:34: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta, lp.single_apply, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3271/3335] Replayed ACInstability.Transfers.Euclidean
+warning: ACInstability/Transfers/Euclidean.lean:34:6: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quarterTurn, Matrix.mul_apply, Fin.sum_univ_two, Matrix.star_eq_conjTranspose]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Transfers/Euclidean.lean:66:36: This simp argument is unused:
+  Matrix.star_eq_conjTranspose
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ACInstability.rotation, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Transfers/Euclidean.lean:66:66: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ACInstability.rotation, Matrix.star_eq_conjTranspose]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3273/3335] Replayed ACInstability.Transfers.OutsideBand
+warning: ACInstability/Transfers/OutsideBand.lean:60:6: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coordinateFlip, Matrix.mul_apply, Fin.sum_univ_two, Matrix.star_eq_conjTranspose]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3274/3335] Replayed ACInstability.Transfers.Metric
+warning: ACInstability/Transfers/Metric.lean:34:42: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [metricCore, ACInstability.invariantForm, quarterTurn, Matrix.trace_fin_two, Matrix.mul_apply,
+    Fin.sum_univ_two, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Transfers/Metric.lean:34:57: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [metricCore, ACInstability.invariantForm, quarterTurn, Matrix.trace_fin_two, Matrix.mul_apply,
+    Fin.sum_univ_two, Matrix.vecMul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Transfers/Metric.lean:87:10: This simp argument is unused:
+  Matrix.star_eq_conjTranspose
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Transfers/Metric.lean:87:40: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.star_eq_conjTranspose]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Transfers/Metric.lean:95:51: This simp argument is unused:
+  real_inner_self_eq_norm_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quadraticForm, map_sub, inner_sub_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3275/3335] Replayed ACInstability.Transfers.Hyperbolic
+warning: ACInstability/Transfers/Hyperbolic.lean:26:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at h
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3276/3335] Replayed ACInstability.Transfers.DiscreteCell
+warning: ACInstability/Transfers/DiscreteCell.lean:45:8: This simp argument is unused:
+  PiLp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, ACInstability.shear, Matrix.mulVec, dotProduct, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3277/3335] Replayed ACInstability.Transfers.Gap
+warning: ACInstability/Transfers/Gap.lean:17:5: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3278/3335] Replayed ACInstability.Transfers.PhaseGrid
+warning: ACInstability/Transfers/PhaseGrid.lean:26:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Transfers/PhaseGrid.lean:26:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Transfers/PhaseGrid.lean:26:44: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Transfers/PhaseGrid.lean:26:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ACInstability/Transfers/PhaseGrid.lean:26:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3280/3335] Replayed ACInstability.Transfers.Growth
+warning: ACInstability/Transfers/Growth.lean:32:47: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3299/3383] Replayed ACInstability.Spectral.BoundaryDivergence
+warning: ACInstability/Spectral/BoundaryDivergence.lean:50:5: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3300/3383] Replayed ACInstability.Spectral.Cayley
+warning: ACInstability/Spectral/Cayley.lean:37:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [he, norm_one, lt_self_iff_false] at hw
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ACInstability/Spectral/Cayley.lean:82:53: This simp argument is unused:
+  zero_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [boundaryEnergy, boundaryAngle, Real.sin_add, Real.cos_add, Real.sin_pi, Real.cos_pi, zero_mul,
+    neg_one_mul, sub_neg_eq_add, Real.sin_two_mul, Real.cos_two_mul, Real.sin_arctan, Real.cos_arctan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/Cayley.lean:82:63: This simp argument is unused:
+  sub_neg_eq_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [boundaryEnergy, boundaryAngle, Real.sin_add, Real.cos_add, Real.sin_pi, Real.cos_pi, zero_mul,
+    neg_one_mul, zero_sub, Real.sin_two_mul, Real.cos_two_mul, Real.sin_arctan, Real.cos_arctan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/Cayley.lean:153:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3319/3383] Replayed ACInstability.Transfers.ContinuumStage
+warning: ACInstability/Transfers/ContinuumStage.lean:15:41: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACInstability/Transfers/ContinuumStage.lean:15:53: Variable name `hσ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hσ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3347/3478] Replayed ACInstability.Spectral.ScalarMeasure
+warning: ACInstability/Spectral/ScalarMeasure.lean:126:13: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+⚠ [3352/3478] Replayed ACInstability.Spectral.PoissonBoundary
+warning: ACInstability/Spectral/PoissonBoundary.lean:77:17: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/PoissonBoundary.lean:77:21: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/PoissonBoundary.lean:77:21: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3354/3478] Replayed ACInstability.Spectral.PolynomialSolutions
+warning: ACInstability/Spectral/PolynomialSolutions.lean:26:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.realSymbol_sub`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Spectral/PolynomialSolutions.lean:31:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.realSymbol_mul`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Spectral/PolynomialSolutions.lean:95:18: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+⚠ [3355/3478] Replayed ACInstability.Spectral.MomentMeasure
+warning: ACInstability/Spectral/MomentMeasure.lean:46:2: Unused tactic linter: `change (commonACDensity v E ≠ 0 ↔ E ∈ discreteACSupport v)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3356/3478] Replayed ACInstability.Spectral.TransferMoment
+warning: ACInstability/Spectral/TransferMoment.lean:51:22: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Transfer.discreteTransfer, Transfer.discreteTransferFrom, Nat.zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/TransferMoment.lean:46:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/TransferMoment.lean:46:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACInstability/Spectral/TransferMoment.lean:88:79: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/TransferMoment.lean:88:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3360/3478] Replayed ACInstability.Operators.DiscreteBoundary
+warning: ACInstability/Operators/DiscreteBoundary.lean:59:23: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Real.norm_eq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Operators/DiscreteBoundary.lean:60:14: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hn, abs_nonneg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Operators/DiscreteBoundary.lean:63:25: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstSiteChange]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Operators/DiscreteBoundary.lean:66:25: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [firstSiteChange]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3402/3478] Replayed ACInstability.Continuum.OperatorDerivative
+warning: ACInstability/Continuum/OperatorDerivative.lean:24:0: automatically included section variable(s) unused in theorem `ACInstability.Continuum.hasDerivAt_operator_of_apply`:
+  [SMulCommClass ℝ 𝕜 Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SMulCommClass ℝ 𝕜 Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3403/3478] Replayed ACInstability.Spectral.RenormalizedCauchy
+warning: ACInstability/Spectral/RenormalizedCauchy.lean:41:58: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [renormalizedKernel, Complex.add_im, Complex.add_re, Complex.mul_im, Complex.one_im, Complex.one_re,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.mul_re, Complex.I_re, Complex.I_im, mul_zero, mul_one, zero_add,
+    add_zero, pow_two, Complex.sub_re, Complex.sub_im, zero_sub, Complex.inv_re, Complex.inv_im, Complex.normSq_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3405/3478] Replayed ACInstability.Spectral.FunctionalTransfer
+warning: ACInstability/Spectral/FunctionalTransfer.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Spectral/FunctionalTransfer.lean:31:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.continuous_mapMatrix`:
+  [NormedAlgebra ℚ A]
+  [CompleteSpace A]
+  [Algebra ℚ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ A] [CompleteSpace A] [Algebra ℚ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Spectral/FunctionalTransfer.lean:35:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.map_algebraGenerator`:
+  [NormedAlgebra ℚ A]
+  [CompleteSpace A]
+  [Algebra ℚ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℚ A] [CompleteSpace A] [Algebra ℚ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3406/3478] Replayed ACInstability.Continuum.OperatorODE
+warning: ACInstability/Continuum/OperatorODE.lean:21:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Continuum/OperatorODE.lean:31:13: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+⚠ [3426/3544] Replayed ACInstability.Spectral.OperatorTransfer
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:6: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:6: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:6: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:6: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: ACInstability/Spectral/OperatorTransfer.lean:40:54: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [operatorMatrix_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:6: This simp argument is unused:
+  ContinuousLinearMap.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [operatorMatrix_apply, Matrix.mul_apply, Fin.sum_univ_two, map_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:36: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [operatorMatrix_apply, Matrix.mul_apply, Fin.sum_univ_two, ContinuousLinearMap.mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:45: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:49: Unused tactic linter: `abel` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/OperatorTransfer.lean:43:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ACInstability/Spectral/OperatorTransfer.lean:68:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Spectral/OperatorTransfer.lean:113:33: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: ACInstability/Spectral/OperatorTransfer.lean:103:63: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [algebraEndpointTransfer, operatorMatrix_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3428/3544] Replayed ACInstability.Spectral.DensitySupport
+warning: ACInstability/Spectral/DensitySupport.lean:26:68: This simp argument is unused:
+  and_not_self_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_inter_iff, mem_ofPred_eq, mem_empty_iff_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/DensitySupport.lean:37:39: This simp argument is unused:
+  not_lt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_ofPred_eq, not_imp, nonpos_iff_eq_zero, mem_inter_iff, pos_iff_ne_zero, not_not]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/DensitySupport.lean:37:47: This simp argument is unused:
+  nonpos_iff_eq_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_ofPred_eq, not_imp, not_lt, mem_inter_iff, pos_iff_ne_zero, not_not]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3429/3544] Replayed ACInstability.Spectral.MaximalMeasure
+warning: ACInstability/Spectral/MaximalMeasure.lean:37:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.maximalVector_norm_le`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Spectral/MaximalMeasure.lean:101:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.HasMaximalSpectralType.mutual_ac`:
+  [SeparableSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SeparableSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3437/3544] Replayed ACInstability.Continuum.Observability
+warning: ACInstability/Continuum/Observability.lean:64:65: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3449/3544] Replayed ACInstability.Essential.FiniteMultiplicity
+warning: ACInstability/Essential/FiniteMultiplicity.lean:39:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Essential/FiniteMultiplicity.lean:42:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Essential/FiniteMultiplicity.lean:43:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Essential/FiniteMultiplicity.lean:45:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3451/3544] Replayed ACInstability.Essential.Bounded
+warning: ACInstability/Essential/Bounded.lean:33:10: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+⚠ [3452/3544] Replayed ACInstability.Essential.DiscretePackets
+warning: ACInstability/Essential/DiscretePackets.lean:44:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Essential/DiscretePackets.lean:113:34: This simp argument is unused:
+  hidx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_sub_cancel, hidx']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscretePackets.lean:113:39: This simp argument is unused:
+  hidx'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_sub_cancel, hidx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscretePackets.lean:164:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACInstability/Essential/DiscretePackets.lean:182:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACInstability/Essential/DiscretePackets.lean:184:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3453/3544] Replayed ACInstability.Essential.DiscreteBand
+warning: ACInstability/Essential/DiscreteBand.lean:39:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Essential/DiscreteBand.lean:39:55: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Essential/DiscreteBand.lean:39:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3454/3544] Replayed ACInstability.Essential.DiscreteCompact
+warning: ACInstability/Essential/DiscreteCompact.lean:23:35: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵s̲u̲m̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Essential/DiscreteCompact.lean:26:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACInstability/Essential/DiscreteCompact.lean:34:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACInstability/Essential/DiscreteCompact.lean:27:34: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta, lp.single_apply, smul_eq_mul, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscreteCompact.lean:31:34: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta, lp.single_apply, hbk, Ne.symm hbk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscreteCompact.lean:31:50: This simp argument is unused:
+  hbk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta, lp.single_apply, Pi.single_apply, Ne.symm hbk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscreteCompact.lean:41:32: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta, lp.single_apply, hbk, Ne.symm hbk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscreteCompact.lean:41:48: This simp argument is unused:
+  hbk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [delta, lp.single_apply, Pi.single_apply, Ne.symm hbk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscreteCompact.lean:52:46: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ACInstability/Essential/DiscreteCompact.lean:52:46: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [compactOperator, Submodule.mem_mk, IsCompactOperator]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Essential/DiscreteCompact.lean:66:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACInstability/Essential/DiscreteCompact.lean:68:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3464/3617] Replayed ACInstability.Continuum.ClosedAdjoint
+warning: ACInstability/Continuum/ClosedAdjoint.lean:158:0: automatically included section variable(s) unused in theorem `ACInstability.Continuum.isClosed_subSmul`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3468/3617] Replayed ACInstability.Continuum.Trace
+warning: ACInstability/Continuum/Trace.lean:141:47: This simp argument is unused:
+  inner_add_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Submodule.coe_add, Submodule.coe_smul, maximalDerivative_add_H1, maximalDerivative_smul_H1,
+    inner_add_left, inner_smul_left, maximalDerivative_of_H10]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3474/3617] Replayed ACInstability.Spectral.UnboundedResolventAnalytic
+warning: ACInstability/Spectral/UnboundedResolventAnalytic.lean:15:0: automatically included section variable(s) unused in theorem `ACInstability.Continuum.IsResolvent.sub_eq`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3476/3617] Replayed ACInstability.Essential.Weyl
+warning: ACInstability/Essential/Weyl.lean:98:8: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Essential/Weyl.lean:234:15: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Essential/Weyl.lean:234:46: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+⚠ [3477/3617] Replayed ACInstability.Essential.Discrete
+warning: ACInstability/Essential/Discrete.lean:41:27: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [firstSiteChange_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3495/3617] Replayed ACInstability.Continuum.IntegralODE
+warning: ACInstability/Continuum/IntegralODE.lean:36:0: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.continuous_extendCurve`:
+  [NormedSpace ℝ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ H] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/IntegralODE.lean:40:0: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.extendCurve_of_mem`:
+  [NormedSpace ℝ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ H] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/IntegralODE.lean:44:0: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.norm_extendCurve_le`:
+  [NormedSpace ℝ H]
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ H] [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3496/3617] Replayed ACInstability.Continuum.Volterra
+warning: ACInstability/Continuum/Volterra.lean:33:8: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.weightCurve_apply`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/Volterra.lean:36:0: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.weightCurve_add`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/Volterra.lean:41:8: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.weightCurve_zero`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/Volterra.lean:261:31: Variable name `had` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _had
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACInstability/Continuum/Volterra.lean:308:0: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.extend_mapCurve`:
+  [CompleteSpace H]
+  [CompleteSpace K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] [CompleteSpace K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3497/3617] Replayed ACInstability.Continuum.HalfLineIntegralODE
+warning: ACInstability/Continuum/HalfLineIntegralODE.lean:26:0: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.coefficient_measurable_Icc`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/HalfLineIntegralODE.lean:31:0: automatically included section variable(s) unused in theorem `ACInstability.IntegralODE.coefficient_norm_Icc`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/HalfLineIntegralODE.lean:71:30: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [3502/3617] Replayed ACInstability.Spectral.DiscreteSpectralCriteria
+warning: ACInstability/Spectral/DiscreteSpectralCriteria.lean:97:76: Variable name `E` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _E
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3505/3617] Replayed ACInstability.Floquet.Periodic
+warning: ACInstability/Floquet/Periodic.lean:32:28: This simp argument is unused:
+  Int.add_emod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [periodicBarrierSite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/Periodic.lean:36:41: This simp argument is unused:
+  Int.mul_emod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [periodicBarrierSite, Int.add_emod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/Periodic.lean:56:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [3506/3617] Replayed ACInstability.Floquet.BlochAlgebra
+warning: ACInstability/Floquet/BlochAlgebra.lean:47:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at h
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ACInstability/Floquet/BlochAlgebra.lean:58:79: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Floquet/BlochAlgebra.lean:58:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3508/3617] Replayed ACInstability.Floquet.DiscreteDynamics
+warning: ACInstability/Floquet/DiscreteDynamics.lean:51:30: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Transfer.discreteTransferFrom, ACInstability.discreteFree, Matrix.mul_apply, Fin.sum_univ_two,
+    Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_fin_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3526/3663] Replayed ACInstability.Spectral.ContinuumWeyl
+warning: ACInstability/Spectral/ContinuumWeyl.lean:24:49: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACInstability/Spectral/ContinuumWeyl.lean:176:75: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.conj_re, Complex.conj_im, Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im,
+    Complex.I_re, Complex.I_im, Complex.ofReal_re, Complex.ofReal_im, zero_mul, mul_zero, one_mul, zero_add, add_zero,
+    sub_zero, zero_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/ContinuumWeyl.lean:177:38: This simp argument is unused:
+  zero_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.conj_re, Complex.conj_im, Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im,
+    Complex.I_re, Complex.I_im, Complex.ofReal_re, Complex.ofReal_im, zero_mul, mul_zero, one_mul, mul_one, zero_add,
+    add_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/ContinuumWeyl.lean:177:48: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/ContinuumWeyl.lean:177:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3527/3663] Replayed ACInstability.Spectral.ContinuumRobinWeyl
+warning: ACInstability/Spectral/ContinuumRobinWeyl.lean:168:38: This simp argument is unused:
+  zero_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.conj_re, Complex.conj_im, Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im,
+    Complex.I_re, Complex.I_im, Complex.ofReal_re, Complex.ofReal_im, zero_mul, mul_zero, one_mul, zero_add, add_zero,
+    sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/ContinuumRobinWeyl.lean:168:48: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Spectral/ContinuumRobinWeyl.lean:168:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3533/3663] Replayed ACInstability.Spectral.ContinuumScalar
+warning: ACInstability/Spectral/ContinuumScalar.lean:16:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Spectral/ContinuumScalar.lean:17:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Spectral/ContinuumScalar.lean:18:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3538/3663] Replayed ACInstability.Essential.CayleyPackets
+warning: ACInstability/Essential/CayleyPackets.lean:96:36: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Essential/CayleyPackets.lean:97:6: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [3545/3663] Replayed ACInstability.Essential.Isolation
+warning: ACInstability/Essential/Isolation.lean:66:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3549/3663] Replayed ACInstability.Continuum.GeneralTransfer
+warning: ACInstability/Continuum/GeneralTransfer.lean:37:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:43:0: automatically included section variable(s) unused in theorem `ACInstability.GeneralTransfer.matrix_norm_fin_two`:
+  [NormedAlgebra ℝ A]
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ A] [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:63:0: automatically included section variable(s) unused in theorem `ACInstability.GeneralTransfer.coefficient_apply`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:66:0: automatically included section variable(s) unused in theorem `ACInstability.GeneralTransfer.continuous_generator`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:81:0: automatically included section variable(s) unused in theorem `ACInstability.GeneralTransfer.coefficientBound_nonneg`:
+  [NormedAlgebra ℝ A]
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ A] [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:125:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:128:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:134:0: automatically included section variable(s) unused in theorem `ACInstability.GeneralTransfer.matrixMap_apply`:
+  [CompleteSpace A]
+  [CompleteSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [CompleteSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Continuum/GeneralTransfer.lean:137:0: automatically included section variable(s) unused in theorem `ACInstability.GeneralTransfer.map_generator`:
+  [CompleteSpace A]
+  [CompleteSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [CompleteSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3551/3663] Replayed ACInstability.Continuum.GeneralTransferRegularity
+warning: ACInstability/Continuum/GeneralTransferRegularity.lean:29:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACInstability/Continuum/GeneralTransferRegularity.lean:46:24: `ContinuousLinearMap.lipschitz` has been deprecated: Use `ContinuousLinearMap.lipschitzWith` instead
+warning: ACInstability/Continuum/GeneralTransferRegularity.lean:58:27: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.det_fin_two, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Continuum/GeneralTransferRegularity.lean:75:29: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [entryCLM, generator, Fin.sum_univ_two, Matrix.of_apply, Matrix.vecMul, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Continuum/GeneralTransferRegularity.lean:77:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Continuum/GeneralTransferRegularity.lean:77:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3558/3663] Replayed ACInstability.Submission.EssentialCertificates
+warning: ACInstability/Submission/EssentialCertificates.lean:68:0: automatically included section variable(s) unused in theorem `ACInstability.Submission.isRealSpectralPoint_iff_pmapSpectrum`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Submission/EssentialCertificates.lean:94:0: automatically included section variable(s) unused in theorem `ACInstability.Submission.graph_eigenvectorSpan_eq_kernel`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3559/3663] Replayed ACInstability.Floquet.Bilateral
+warning: ACInstability/Floquet/Bilateral.lean:51:28: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/Bilateral.lean:53:28: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lp.single_apply, hn, hnm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/Bilateral.lean:72:43: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵o̲n̲e̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲s̲e̲l̲f̲
+warning: ACInstability/Floquet/Bilateral.lean:114:30: This simp argument is unused:
+  potentialOperator_coordinate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lp.inner_eq_tsum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/Bilateral.lean:117:27: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [RCLike.inner_apply, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3560/3663] Replayed ACInstability.Floquet.DiscretePackets
+warning: ACInstability/Floquet/DiscretePackets.lean:25:61: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [potentialOperator_coordinate, delta, lp.single_apply, hk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/DiscretePackets.lean:30:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Floquet/DiscretePackets.lean:67:60: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_sub, Nat.cast_zero, Nat.cast_one, zero_add, Complex.ofReal_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/DiscretePackets.lean:67:69: This simp argument is unused:
+  Complex.ofReal_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_sub, Nat.cast_zero, Nat.cast_one, zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3562/3663] Replayed ACInstability.Floquet.Residues
+warning: ACInstability/Floquet/Residues.lean:34:13: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵s̲u̲m̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Floquet/Residues.lean:35:4: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵o̲n̲e̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲s̲e̲l̲f̲
+warning: ACInstability/Floquet/Residues.lean:54:58: This simp argument is unused:
+  Int.add_emod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [residueProjection_coordinate, translate_coordinate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/Residues.lean:71:51: This simp argument is unused:
+  Int.add_emod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stateSlice_coordinate, translate_coordinate, add_assoc, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Floquet/Residues.lean:71:64: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stateSlice_coordinate, translate_coordinate, Int.add_emod, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3565/3663] Replayed ACInstability.Transfers.ExactHyperbolic
+warning: ACInstability/Transfers/ExactHyperbolic.lean:71:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACInstability/Transfers/ExactHyperbolic.lean:76:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3566/3663] Replayed ACInstability.Floquet.HyperbolicCoercivity
+warning: ACInstability/Floquet/HyperbolicCoercivity.lean:31:30: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3567/3663] Replayed ACInstability.Floquet.DiscreteGap
+warning: ACInstability/Floquet/DiscreteGap.lean:73:45: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  tendsto_finset_̵s̵S̲um
+warning: ACInstability/Floquet/DiscreteGap.lean:77:16: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵s̲u̲m̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Floquet/DiscreteGap.lean:77:46: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵o̲n̲e̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲s̲e̲l̲f̲
+⚠ [3576/3663] Replayed ACInstability.Floquet.WeightedTransfer
+warning: ACInstability/Floquet/WeightedTransfer.lean:34:45: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [weightedEntryCLM_apply, generator, Matrix.vecMul, dotProduct, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3577/3663] Replayed ACInstability.Floquet.SmoothCutoff
+warning: ACInstability/Floquet/SmoothCutoff.lean:120:10: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+⚠ [3578/3663] Replayed ACInstability.Floquet.BilinearAC
+warning: ACInstability/Floquet/BilinearAC.lean:36:45: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+⚠ [3579/3663] Replayed ACInstability.Floquet.WholeLineWeakConverse
+warning: ACInstability/Floquet/WholeLineWeakConverse.lean:26:16: `ContinuousLinearMap.lipschitz` has been deprecated: Use `ContinuousLinearMap.lipschitzWith` instead
+⚠ [3580/3663] Replayed ACInstability.Floquet.CutoffPackets
+warning: ACInstability/Floquet/CutoffPackets.lean:105:26: `ContinuousLinearMap.lipschitz` has been deprecated: Use `ContinuousLinearMap.lipschitzWith` instead
+warning: ACInstability/Floquet/CutoffPackets.lean:110:26: `ContinuousLinearMap.lipschitz` has been deprecated: Use `ContinuousLinearMap.lipschitzWith` instead
+⚠ [3586/3663] Replayed ACInstability.Background.ExactArcsine
+warning: ACInstability/Background/ExactArcsine.lean:62:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ACInstability/Background/ExactArcsine.lean:128:40: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3592/3663] Replayed ACInstability.Floquet.GapComponents
+warning: ACInstability/Floquet/GapComponents.lean:152:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: ACInstability/Floquet/GapComponents.lean:156:32: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3594/3663] Replayed ACInstability.Floquet.DiscreteGapData
+warning: ACInstability/Floquet/DiscreteGapData.lean:30:68: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACInstability/Floquet/DiscreteGapData.lean:96:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Floquet/DiscreteGapData.lean:96:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3597/3663] Replayed ACInstability.Spectral.CompactTransfer
+warning: ACInstability/Spectral/CompactTransfer.lean:53:10: This simp argument is unused:
+  algebraMap_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/CompactTransfer.lean:55:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.realOperatorHom_continuous`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3600/3663] Replayed ACInstability.Spectral.ContinuumCyclicity
+warning: ACInstability/Spectral/ContinuumCyclicity.lean:74:32: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+warning: ACInstability/Spectral/ContinuumCyclicity.lean:75:4: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [3614/3663] Replayed ACInstability.Spectral.MeasurableOperatorTransfer
+warning: ACInstability/Spectral/MeasurableOperatorTransfer.lean:61:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.matrixAction_apply`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Spectral/MeasurableOperatorTransfer.lean:64:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.matrixAction_one`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACInstability/Spectral/MeasurableOperatorTransfer.lean:67:0: automatically included section variable(s) unused in theorem `ACInstability.Spectral.matrixAction_generator`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3617/3663] Replayed ACInstability.Spectral.MeasurableInteraction
+warning: ACInstability/Spectral/MeasurableInteraction.lean:59:6: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:59:20: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:64:6: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:64:20: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:69:6: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:69:20: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:74:6: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:74:20: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:90:8: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:90:22: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:90:33: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    dotProduct, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:98:8: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:98:22: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:98:33: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    dotProduct, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:106:8: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:106:22: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:106:33: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    dotProduct, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:114:8: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, dotProduct,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:114:22: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    smul_eq_mul, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACInstability/Spectral/MeasurableInteraction.lean:114:33: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [measurableInteraction, Matrix.adjugate_fin_two, Matrix.mul_apply, Fin.sum_univ_two, Matrix.vecMul,
+    dotProduct, entryCLM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3627/3663] Replayed ACInstability.Spectral.GeneralSpectralCriteria
+warning: ACInstability/Spectral/GeneralSpectralCriteria.lean:30:9: Variable name `E` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _E
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACInstability/Spectral/GeneralSpectralCriteria.lean:42:9: Variable name `E` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _E
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3633/3663] Replayed ACInstability.Floquet.Discrete
+warning: ACInstability/Floquet/Discrete.lean:75:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3643/3663] Replayed ACInstability.Floquet.ContinuumBlochPositiveMass
+warning: ACInstability/Floquet/ContinuumBlochPositiveMass.lean:52:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACInstability/Floquet/ContinuumBlochPositiveMass.lean:52:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3653/3663] Replayed ACInstability.Floquet.Continuum
+warning: ACInstability/Floquet/Continuum.lean:57:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3654/3663] Replayed ACInstability.SourceConsequences
+warning: ACInstability/SourceConsequences.lean:29:57: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACInstability/SourceConsequences.lean:42:58: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3655/3663] Replayed ACInstability.Submission.RemainingFormulas
+warning: ACInstability/Submission/RemainingFormulas.lean:68:39: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Build completed successfully (3663 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, ACInstability.Verified.period_succ, ACInstability.Verified.stepCount_mul_stepDrop, ACInstability.Verified.stepDrop_eq_next_period, ACInstability.Verified.next_height_le_stepDrop, ACInstability.Verified.step_value_bounds, ACInstability.Verified.stepLength_mul_stepDrop, ACInstability.Verified.stepCount_mul_barrierHeight, ACInstability.Verified.background_squared_block_cost, ACInstability.Verified.perturbation_block_mass, ACInstability.Verified.height_three, ACInstability.Verified.lpCost_nonneg, ACInstability.Verified.blockBudget_eq_lpCost, ACInstability.Verified.finite_step_cost_le_budget, ACInstability.Verified.lpCost_summable, ACInstability.Verified.finite_step_cost_summable, ACInstability.Verified.barrierHeight_tendsto_zero, ACInstability.Verified.height_tendsto_zero, ACInstability.Verified.phase_step_relative_tendsto_zero, ACInstability.Verified.rotation_det, ACInstability.Verified.discreteFree_det, ACInstability.Verified.discreteBasis_det, ACInstability.Verified.discrete_free_conjugacy, ACInstability.Verified.discrete_barrier_conjugacy, ACInstability.Verified.shear_rotation_half_trace, ACInstability.Verified.continuumFree_det, ACInstability.Verified.continuum_free_conjugacy, ACInstability.Verified.continuum_period_half_trace, ACInstability.Verified.invariantForm_covariant, ACInstability.Verified.invariantForm_preserved, ACInstability.Verified.invariantForm_rotation, ACInstability.Verified.continuum_amplitude_identity, ACInstability.Verified.discrete_free_power_conjugacy, ACInstability.Verified.discrete_period_conjugacy, ACInstability.Verified.discrete_period_det, ACInstability.Verified.cos_sq_lower, ACInstability.Verified.gap_margin, ACInstability.Verified.sqrt_metric_ratio_bound, ACInstability.Verified.endpoint_sum_bound, ACInstability.Verified.integrated_endpoint_bound, ACInstability.Verified.zero_of_endpoint_estimates, ACInstability.Verified.measure_zero_of_endpoint_growth, ACInstability.Verified.paper_main_and_small_norm_refinement, ACInstability.Verified.paper_main_refinement_and_essential_spectra, ACInstability.Verified.general_continuum_spectral_criteria, ACInstability.Verified.general_discrete_spectral_criteria, ACInstability.Verified.periodic_discrete_floquet, ACInstability.Verified.periodic_continuum_floquet, ACInstability.Verified.periodic_cell_complex_phase_regularities, ACInstability.Verified.arcsine_full_period_and_counting, ACInstability.Verified.sl2_hyperbolic_spectral_formula, ACInstability.Verified.source_product_and_spatial_means, ACInstability.Verified.uniform_periodic_gap_geometry, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 65954 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

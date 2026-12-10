@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "selected_theorems": 52,
+  "guarded_inputs": 325,
+  "source_files": 295,
+  "additional_block_variation_axiom_reports": 8,
+  "scope": "Theorem1.1 and Remark4.1 with the same actual potentials, all fixed boundaries and caps; essential bands and isolated finite eigenvalues; full general Lemmas2.1/2.2 and Proposition2.3; actual whole-line Floquet spectrum and gap components at every real energy; every-gap uniform geometry and adjacent-gap separation; literal C-infinity complex phase, arcsine and signed hyperbolic formulas; infinite products and spatial means. See RESULTS.md for exact domains and quantifiers. Historical results are excluded as listed below.",
+  "lean": "leanprover/lean4:v4.35.0",
+  "compiler_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "con_ron_verified_declarations": 65954,
+  "accepted_kernels": [
+    "con-ron --verified",
+    "NanoDa",
+    "Lean default"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "input_hashes": {
+    "Challenge.lean": "a2e13fe44aaef75d46a6ff64d2a747423c2d80cb8262a91f9134bc6d0becfa68",
+    "Solution.lean": "2313c0718ad05bcd9def617ca5e6408fcb8c59f4359e30a32fb935efadb31228",
+    "ACInstability/SubmissionDefinitions.lean": "39b739a4703dfd19b99b801ba0da24635a2daa6f4fb328affaf147d039884ba9"
+  },
+  "run_receipt_sha256": "58584f5a1c2cac96015dbb4952d883cfd8b87383e7d300e76e17790cd0f9788d",
+  "finished_utc": "2026-12-10T10:30:29.368962+00:00",
+  "exclusions": [
+    "Complete cited historical results C01-C07, including the external L1 stability theorem used in the sharpness interpretation.",
+    "The complete external Last-Simon liminf characterization and original averaged-measure construction C08/C09; independent checked arguments prove the full paper-specific Lemmas2.1/2.2 and Proposition2.3.",
+    "Nonmathematical declarations of the externally cited manuscript.",
+    "Human peer review of the Lean proof implementations, public publication, Palomar registration and Palomar acceptance."
+  ]
+}

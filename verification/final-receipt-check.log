@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "failures": [],
+  "checked_inputs": 325,
+  "checked_output_files": 6,
+  "scope": "All52 declarations listed in comparator.json: full counterexample/refinement, essential spectra and isolated eigenvalues, general spectral criteria, actual whole-line Floquet, full gap geometry, literal formulas and supporting results; see RESULTS.md for exact domains and historical exclusions"
+}

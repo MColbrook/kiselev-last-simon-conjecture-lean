@@ -1,0 +1,158 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+project:
+  name: "Counterexamples to the Kiselev–Last–Simon Conjecture for General Backgrounds"
+  description: >-
+    Lean proofs of discrete and continuum counterexamples to the
+    Kiselev–Last–Simon conjecture for general backgrounds. Bounded nonnegative
+    decaying background potentials have full free absolutely continuous
+    support. Nonnegative nonincreasing perturbations, belonging to every
+    finite real Lp or ellp space with p>1, destroy the entire absolutely
+    continuous spectrum for every fixed self-adjoint left boundary. One
+    sequence of capped perturbations for the same backgrounds converges to
+    zero in supremum, variation and every fixed such Lp or ellp norm.
+    The continuum operators dominate the free Dirichlet form. The actual
+    essential spectra and isolated finite-multiplicity eigenvalues outside
+    the bands are proved. The development also proves the full general
+    spectral criteria stated in the paper, actual whole-line periodic
+    Floquet spectrum and gap-component equivalence at every real energy,
+    uniform geometry and growth in every gap meeting a compact regular
+    energy interval, smooth complex phase formulas, exact arcsine lengths,
+    signed hyperbolic eigenvalues, products, spatial means and literal block
+    and variation identities. The 52 selected declarations are compared
+    against a separately reviewed Mathlib-only Challenge.
+  authors: ["Matthew J. Colbrook"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Matthew J. Colbrook"]
+classification:
+  arxiv: ["math.SP"]
+  msc2020: ["34L40", "47B36", "34L05", "47A55"]
+sources:
+  - title: "Destruction of absolutely continuous spectrum by square-integrable perturbations"
+    authors: ["Matthew J. Colbrook"]
+    id: "10.5281/zenodo.24412739"
+    type: "paper"
+    relationship: "formalizes"
+    location: "Theorem 1.1, Lemmas 2.1/2.2, Proposition 2.3, Remark 4.1 and the paper-specific supporting assertions"
+    note: >-
+      The externally cited manuscript is dated 21 November 2026. Its reviewed
+      source SHA256 was
+      c3a53d3ff33cf8cdaf72a7e996b85fd26c0debc2495825bdec85e28ac2884cb8.
+      No manuscript or cover letter is distributed in this repository.
+      CLAIMS.md records every claim, assumption, domain and constant.
+related_formalizations:
+  - id: "https://github.com/cadamcat/anderson-ac-lean4/tree/51e7e5f40bbbe47e6be3f05eb0baac3081b12969"
+    relationship: "adapts"
+    note: "Attributed bounded Borel/PVM proof ports, resolvents and scalar moments; original notices are retained."
+  - id: "https://github.com/adambornemann-glitch/Spectra/tree/8dbaaf6728d1342ae16acf79fd7eef7c59b37e63"
+    relationship: "adapts"
+    note: "Attributed PVM, Cauchy, singular-Weyl-sequence and isolated-eigenvalue foundations; see source headers and ATTRIBUTION.md."
+  - id: "https://github.com/hilbert6/hilbert6/tree/55a95a5601becacd418cd8d382593e004fbf8a29"
+    relationship: "adapts"
+    note: "Attributed unbounded self-adjoint, closed-operator and Cayley-transform proof ports."
+status:
+  scope: >-
+    The 52 selected Challenge/Solution statements prove Theorem 1.1 and
+    Remark 4.1 for the same actual potentials, all fixed separated boundaries,
+    all caps and all finite real p>1; actual essential bands and isolated
+    finite-dimensional eigenvalues outside them; full general Lemmas 2.1/2.2
+    and Proposition 2.3 for arbitrary bounded real potentials, measurable in
+    the continuum; whole-line Floquet and gap equivalence at every real
+    energy; uniform every-gap geometry; and literal smooth-phase, arcsine,
+    hyperbolic, product and spatial-mean formulas. Additional literal block
+    and variation identities are built and axiom-audited by PaperClaims.lean.
+    Ordinary operator graphs, genuine weak Sobolev domains, bounded
+    two-sided inverses, maximal scalar spectral measures and RN-density
+    AC supports are used. RESULTS.md states the exact quantifiers and
+    conventions. The complete historical results C01-C09 in CLAIMS.md,
+    including the external Last-Simon characterization and original averaged
+    construction, are contextual exclusions; their paper-specific consequences
+    have independent checked proofs. Mechanical outcomes are the current
+    hash-guarded run receipt and verification/FINAL_STATUS.md.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6 (Codex; exact serving revision not exposed)"]
+      framework: "Codex desktop with parallel AI agents; Windows and VT_Gauss Linux"
+      tool_setup: >-
+        AI-assisted proof development, source-to-statement inventory and
+        separately assigned AI statement, proof and clarity reviews.
+        Lean 4.35.0 and every Mathlib dependency are pinned. Reused proofs
+        retain their upstream attribution. Exact arithmetic and analytic
+        tactics produce kernel-checked terms. Strict Lean Comparator and
+        con-ron, NanoDa and Lean exported-proof checking use the three
+        permitted axioms. Actual commands, executable hashes and outputs
+        are recorded under verification/. There is no solution proof hole,
+        unproved custom axiom or native-execution trust.
+      cost:
+        wall_time: "Actual stage timings are recorded in verification/run-receipt.json."
+        spend_usd: "not tracked"
+        hardware: "Windows workstation and VT_Gauss Linux host"
+      prompting_notes: >-
+        The user requested the complete paper-specific formalization,
+        excluding historical theorems, full statement fidelity, existing-proof
+        attribution, exact numerical bounds, independent labelled AI reviews,
+        strict Challenge/Solution comparison, all axiom reports and a clean
+        submission repository. AI systems are credited here as production
+        tools rather than listed as project authors.
+  spend_usd: "not tracked"
+  notes: >-
+    Mathematical proof construction and reviews used separate AI agents.
+    Review reports distinguish each reviewer's contributions from independently
+    reviewed work. All 52 intentional holes are confined to the statement-only
+    Challenge; Solution does not import it. Source cleanup centralizes
+    diagnostics and preserves the mathematical declarations and proofs.
+fidelity:
+  divergences: >-
+    Natural lattice coordinate n represents paper site n+1; cap index J
+    represents paper J+3. Half-line functions have a harmless extension to
+    negative arguments, while spatial domains use (0,infinity). Boundary
+    parameters are Option Real, with the discrete reindexing convention
+    stated explicitly. AC supports are compared modulo null sets using
+    RN-positive sets. Whole-line periodic operators are genuinely bilateral.
+    The increasing discrete phase reverses the integer center labels.
+    The continuum atan phase agrees with principal arg in a uniform
+    small-height neighborhood. Gap constants precede height, period and
+    energy; an enlarged regular interval supplies endpoint margins.
+    Alternative checked operator and spectral arguments establish the
+    paper's stated consequences without assuming cited historical results.
+review:
+  status: "Matthew J. Colbrook checked the manuscript-to-Lean statement translation; separate AI proof, fidelity and clarity reviews; no Palomar acceptance claimed"
+  reviewers:
+    - "Matthew J. Colbrook: checked the translation from the manuscript to the Lean statements"
+    - "Codex spectral_proofs AI: independent statement-interface, proof-preservation and repository review; authored mathematical foundations excluded as specified in the report"
+    - "Codex construction_proofs AI: independent statement, proof-cleanup and submission review; authored mathematical foundations excluded as specified in the report"
+  notes: >-
+    Matthew J. Colbrook checked the translation from the manuscript to the
+    Lean statements. This records a human check of statement fidelity,
+    without asserting human peer review of the Lean proof implementations.
+    Current reports and frozen source hashes are in reviews/ and verification/.
+    AI reviews are distinct from Lean kernel checking and independent
+    exported-proof checking. Upstream authors remain credited for reused
+    source; Matthew J. Colbrook is the sole author of this project.
+alignment:
+  namespace: "ACInstability.Verified"
+  statements:
+    - source: "Theorem 1.1 and Remark 4.1; essential-spectrum assertions"
+      lean: "paper_main_and_small_norm_refinement; paper_main_refinement_and_essential_spectra"
+      module: "Solution"
+      status: "proved"
+      note: "Common actual potentials with all exponent, boundary and cap quantifiers."
+    - source: "Lemmas 2.1/2.2 and Proposition 2.3"
+      lean: "general_continuum_spectral_criteria; general_discrete_spectral_criteria"
+      module: "Solution"
+      status: "proved"
+      note: "Full bounded-potential generality, measurable in the continuum."
+    - source: "Periodic interpretation, every-gap geometry and literal source formulas"
+      lean: "The seven remaining paper-specific declarations and 41 supporting declarations selected in comparator.json"
+      module: "Solution"
+      status: "proved"
+      note: "Exact domains and hypotheses are recorded in the reviewed Challenge and CLAIMS.md."
+acknowledgements: >-
+  Lean and Mathlib contributors and the attributed Anderson/TauCeti, Spectra
+  and Hilbert6 proof authors. ATTRIBUTION.md and retained source headers give
+  exact proof provenance and licence notices. AI production and review
+  contributions are disclosed under automation and in the review reports.

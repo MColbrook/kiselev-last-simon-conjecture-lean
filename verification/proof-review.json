@@ -1,0 +1,514 @@
+{
+  "reviewer": "OpenAI Codex construction_proofs AI",
+  "review_kind": "Independent current statement fidelity, proof-cleanup preservation, provenance and direct source replay",
+  "approved": true,
+  "authorship_exclusion": "The reviewer developed construction and continuum foundations, measurable-transfer and continuum inside-Floquet proofs. This report does not claim independent mathematical review of those authored proofs. Cleanup-preservation comparisons and direct replays cover their current files; another assigned AI reviewer reviews the mathematics.",
+  "source_manifest": "verification/proof-sources.json",
+  "source_manifest_sha256": "e759a0d1bb134cbe35e151260e6dd060b41159d7cc801ec30128ca428ee4ec62",
+  "source_manifest_entries": 295,
+  "raw_hash_matches": 295,
+  "source_inventory_matches": true,
+  "proof_cleanup": {
+    "existing_sources_compared": 294,
+    "unchanged_mathematical_proof_code": 294,
+    "mathematical_code_mismatches": 0,
+    "normalization": "Nested Lean comments are removed with string awareness; only complete #print axioms/#check lines are omitted; whitespace outside string literals is collapsed.",
+    "exact_approved_author_header_diagnostic_transform_files": 291,
+    "additional_comment_only_files": [
+      "ACInstability/Construction.lean",
+      "Challenge.lean",
+      "Solution.lean"
+    ],
+    "upstream_notice_lines_checked": 29,
+    "upstream_notice_files_checked": 14,
+    "upstream_notice_changes": 0,
+    "new_module": "PaperClaims.lean",
+    "new_module_role": "Audit-only imports and eight #print axioms queries for literal block-integral and variation claims; no new mathematical assumption.",
+    "pinned_toolchain_manifest_comparator_license_unchanged": true
+  },
+  "statement_checks": {
+    "selected_declarations": 52,
+    "axiom_report_queries": 52,
+    "query_set_equals_comparator_selection": true,
+    "pure_definition_blocks": 3,
+    "pure_blocks_literal_equal": true,
+    "challenge_lines": 989,
+    "challenge_bytes": 51961,
+    "source_claim_inventory_rows": 75,
+    "full_same_potential_quantifiers_preserved": true,
+    "general_bounded_potential_criteria_preserved": true,
+    "whole_line_floquet_all_real_energies_preserved": true,
+    "every_gap_component_width_growth_spacing_preserved": true,
+    "historical_exclusions_explicit": true
+  },
+  "clean_content_checks": {
+    "manuscript_archive_compiled_artifacts": 0,
+    "runtime_cache_directories": 0,
+    "source_symlinks": 0,
+    "project_author": "Matthew J. Colbrook",
+    "ai_production_and_review_disclosed": true,
+    "upstream_authorship_and_licenses_preserved": true
+  },
+  "current_file_sha256": {
+    "Challenge.lean": "a2e13fe44aaef75d46a6ff64d2a747423c2d80cb8262a91f9134bc6d0becfa68",
+    "Solution.lean": "2313c0718ad05bcd9def617ca5e6408fcb8c59f4359e30a32fb935efadb31228",
+    "ACInstability/SubmissionDefinitions.lean": "39b739a4703dfd19b99b801ba0da24635a2daa6f4fb328affaf147d039884ba9",
+    "AxiomReport.lean": "5aa57dc024efedbea4c8628e9e143b20dd50f10e3b691aa40afb696bd0b31169",
+    "PaperClaims.lean": "63b5af755a4e75ef3779af6a4baa66b8e9ba2c9c01acb17eca6fa8fdcb30f6be",
+    "comparator.json": "6cebb0fe429d0a91cc7df44d1634bcc8994a6d91dcb7e6e9e3f53030fd34f50c",
+    "formalization.yaml": "e92f538f15afc9530fb3116ec99b2f32cc4752b744c640a7b4450766fc65e92b",
+    "README.md": "58ed3f57ead1023b7e0c37b1c6cb2da06bbf9e04e63d3b8a9a8387f42677b9fc"
+  },
+  "direct_kernel_replays": {
+    "working_directory": "repository root",
+    "actual_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "import_mode": "Pinned compiled dependencies and project imports whose mathematical code was independently matched to current sources. These direct replays do not replace the complete repository build or Comparator.",
+    "commands": [
+      {
+        "command": "lean.exe Challenge.lean",
+        "exit_code": 0,
+        "expected_statement_hole_warnings": 52,
+        "errors": 0
+      },
+      {
+        "command": "lean.exe Solution.lean",
+        "exit_code": 0,
+        "output": ""
+      },
+      {
+        "command": "lean.exe PaperClaims.lean",
+        "exit_code": 0,
+        "axiom_reports": 8,
+        "all_reports": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "command": "lean.exe AxiomReport.lean",
+        "exit_code": 0,
+        "axiom_reports": 52,
+        "output": "'ACInstability.Verified.period_succ' depends on axioms: [propext]\n'ACInstability.Verified.stepCount_mul_stepDrop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.stepDrop_eq_next_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.next_height_le_stepDrop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.step_value_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.stepLength_mul_stepDrop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.stepCount_mul_barrierHeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.background_squared_block_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.perturbation_block_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.height_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.lpCost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.blockBudget_eq_lpCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.finite_step_cost_le_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.lpCost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.finite_step_cost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.barrierHeight_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.height_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.phase_step_relative_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.rotation_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.discreteFree_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.discreteBasis_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.discrete_free_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.discrete_barrier_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.shear_rotation_half_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.continuumFree_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.continuum_free_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.continuum_period_half_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.invariantForm_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.invariantForm_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.invariantForm_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.continuum_amplitude_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.discrete_free_power_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.discrete_period_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.discrete_period_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.cos_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.gap_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.sqrt_metric_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.endpoint_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.integrated_endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.zero_of_endpoint_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.measure_zero_of_endpoint_growth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.paper_main_and_small_norm_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.paper_main_refinement_and_essential_spectra' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ACInstability.Verified.general_continuum_spectral_criteria' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.general_discrete_spectral_criteria' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.periodic_discrete_floquet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.periodic_continuum_floquet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.periodic_cell_complex_phase_regularities' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ACInstability.Verified.arcsine_full_period_and_counting' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.sl2_hyperbolic_spectral_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.source_product_and_spatial_means' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ACInstability.Verified.uniform_periodic_gap_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    ],
+    "selected_axiom_reports": [
+      {
+        "declaration": "ACInstability.Verified.period_succ",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.stepCount_mul_stepDrop",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.stepDrop_eq_next_period",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.next_height_le_stepDrop",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.step_value_bounds",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.stepLength_mul_stepDrop",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.stepCount_mul_barrierHeight",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.background_squared_block_cost",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.perturbation_block_mass",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.height_three",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.lpCost_nonneg",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.blockBudget_eq_lpCost",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.finite_step_cost_le_budget",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.lpCost_summable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.finite_step_cost_summable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.barrierHeight_tendsto_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.height_tendsto_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.phase_step_relative_tendsto_zero",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.rotation_det",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.discreteFree_det",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.discreteBasis_det",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.discrete_free_conjugacy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.discrete_barrier_conjugacy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.shear_rotation_half_trace",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.continuumFree_det",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.continuum_free_conjugacy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.continuum_period_half_trace",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.invariantForm_covariant",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.invariantForm_preserved",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.invariantForm_rotation",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.continuum_amplitude_identity",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.discrete_free_power_conjugacy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.discrete_period_conjugacy",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.discrete_period_det",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.cos_sq_lower",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.gap_margin",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.sqrt_metric_ratio_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.endpoint_sum_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.integrated_endpoint_bound",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.zero_of_endpoint_estimates",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.measure_zero_of_endpoint_growth",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.paper_main_and_small_norm_refinement",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.paper_main_refinement_and_essential_spectra",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.general_continuum_spectral_criteria",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.general_discrete_spectral_criteria",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.periodic_discrete_floquet",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.periodic_continuum_floquet",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.periodic_cell_complex_phase_regularities",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.arcsine_full_period_and_counting",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.sl2_hyperbolic_spectral_formula",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.source_product_and_spatial_means",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "declaration": "ACInstability.Verified.uniform_periodic_gap_geometry",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ]
+  },
+  "limitations": "This is an AI review and direct source replay, not human peer review, Palomar acceptance, or a claim that the separate complete build and strict Comparator have already run for this input set.",
+  "findings": []
+}
